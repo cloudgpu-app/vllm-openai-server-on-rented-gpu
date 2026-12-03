@@ -6,6 +6,8 @@ Works on any Linux machine with an NVIDIA GPU. If you need one, CloudGPU rents s
 
 > Maintained by the CloudGPU team. Issues and PRs welcome.
 
+> **Interactive VRAM Sizing:** Want to check weights, KV cache (FP16/FP8), and GPU fit across 100 models before renting? Use the [CloudGPU GPU VRAM Calculator](https://cloudgpu.app/gpu-vram-calculator?utm_source=github&utm_medium=github&utm_campaign=v4) (per-model pages e.g. [Qwen3 32B](https://cloudgpu.app/vram/qwen3-32b?utm_source=github&utm_medium=github&utm_campaign=v4), [Llama 3.3 70B](https://cloudgpu.app/vram/llama-3-3-70b?utm_source=github&utm_medium=github&utm_campaign=v4), [DeepSeek R1](https://cloudgpu.app/vram/deepseek-r1?utm_source=github&utm_medium=github&utm_campaign=v4)).
+
 ## Files
 
 | File | Purpose |
